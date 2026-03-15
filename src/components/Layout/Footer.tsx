@@ -19,7 +19,7 @@ export default function Footer() {
           className="mb-12"
         >
           <span className="font-serif text-3xl md:text-5xl tracking-widest text-white select-none relative inline-block group mb-6">
-            NOCTURNE
+            Nikhil Prasad
             <span className="absolute -bottom-2 left-0 w-0 h-[1px] bg-white transition-all duration-500 group-hover:w-full"></span>
           </span>
           <p className="text-zinc-500 max-w-sm mx-auto">

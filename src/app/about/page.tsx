@@ -5,6 +5,8 @@ import Image from 'next/image';
 import { SectionHeading } from '@/components/UI/SectionHeading';
 import { Button } from '@/components/UI/Button';
 import Link from 'next/link';
+import { JourneyTimeline } from '@/components/About/JourneyTimeline';
+import { ClientFeedback } from '@/components/About/ClientFeedback';
 
 export default function AboutPage() {
   return (
@@ -76,6 +78,9 @@ export default function AboutPage() {
                 <Link href="/contact">Send Message</Link>
               </Button>
             </div>
+            
+            <JourneyTimeline />
+            <ClientFeedback />
 
           </div>
 
